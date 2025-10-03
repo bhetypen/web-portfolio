@@ -1,0 +1,48 @@
+[
+  {
+    "title": "LocalMarktPlatz+",
+    "img": "/images/image1.png",
+    "href": "https://gitlab.com/personal-project3992315/local_marktplatz-plus",
+    "description": "A fullstack web platform designed to support local market events with role-specific dashboards, stall map builder, product management, pre-orders, and real-time chat. Built with React, Next.js, Vue/Nuxt, PostgreSQL, and Node.js; integrates Google Maps API, Socket.IO, and JWT.",
+    "stack": "HTML, CSS, React, Nuxt.js, JavaScript, Next.js, PostgreSQL, Socket.IO, RethinkDB, Material UI, Node.js + Express",
+    "status": "Active"
+  },
+  {
+    "title": "NoCodeWebsiteBuilder",
+    "img": "/images/image2.png",
+    "href": "https://nocodewebsitebuilder.bhetycodeport.tech/",
+    "description": "No-code static website generator for beginners. Create and customize multi-page sites via a clean, form-based editor. 100% client-side with IndexedDB, live preview, autosave, and export to static HTML/CSS.",
+    "stack": "React, IndexedDB, HTML, Tailwind, CSS"
+  },
+  {
+    "title": "Quiz App — Interactive Trivia Game",
+    "img": "/images/image4.png",
+    "href": "https://quize.bhetycodes.com/",
+    "description": "Lightweight quiz app using the Open Trivia DB. Multiple-choice, instant feedback, and scoring — built with vanilla JavaScript, HTML, and CSS to showcase async API handling and UX logic.",
+    "stack": "HTML, CSS, JavaScript"
+  },
+  {
+    "title": "Smart Resume Matcher",
+    "img": "/images/resume.png",
+    "href": "#",
+    "description": "AI-assisted resume optimization that matches extracted skills to job listings and suggests improvements using LLM prompts. Vue front-end with a Python API.",
+    "stack": "Python, Flask/FastAPI, Mistral LLM, Vue",
+    "status": "Prototype"
+  },
+  {
+    "title": "Course Booking App",
+    "img": "/images/futureproject1.png",
+    "href": "#",
+    "description": "MERN-style course enrollment with auth, profile, and CRUD for courses. Users can browse and enroll; admins can create, update, archive, and activate courses.",
+    "stack": "Vue, Node.js, Express, MongoDB, Material UI",
+    "status": "Planned"
+  },
+  {
+    "title": "E-Commerce App",
+    "img": "/images/futureproject2.png",
+    "href": "#",
+    "description": "E-commerce platform with catalog filtering, real-time search, cart, secure checkout, and admin dashboard for analytics and user management.",
+    "stack": "Vue, Node.js, Express, MongoDB",
+    "status": "Planned"
+  }
+]
